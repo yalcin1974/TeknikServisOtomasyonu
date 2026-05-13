@@ -38,8 +38,8 @@ Bu uygulama, teknik servis süreçlerini dijitalleştirmek ve operasyonel veriml
 
 ## 📂 Proje Yapısı
 *TeknikServisOtomasyonu.sln:** Ana çözüm dosyası.
-*.gitignore:* Visual Studio'nun oluşturduğu gereksiz build (bin/obj) ve geçici dosyaların repoya girmesini engelleyen yapılandırma[cite: 11, 12].
-*.gitattributes:* Satır sonu karakterlerinin farklı işletim sistemlerinde uyumlu çalışmasını sağlayan ayarlar[cite: 2].
+*.gitignore:* Visual Studio'nun oluşturduğu gereksiz build (bin/obj) ve geçici dosyaların repoya girmesini engelleyen yapılandırma.
+*.gitattributes:* Satır sonu karakterlerinin farklı işletim sistemlerinde uyumlu çalışmasını sağlayan ayarlar.
 
 ---
 
