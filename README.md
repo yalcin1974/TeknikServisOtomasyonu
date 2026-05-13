@@ -51,7 +51,7 @@ Bu uygulama, teknik servis süreçlerini dijitalleştirmek ve operasyonel veriml
 2.  **Veritabanını Hazırlayın:**
     SQL Server üzerinde gerekli tabloları oluşturmak için projede bulunan `.sql` scriptlerini çalıştırın veya Migration adımlarını izleyin.
 3.  **Visual Studio ile Açın:**
-    [cite_start]`TeknikServisOtomasyonu.sln` dosyasını açarak projeyi derleyin.
+    `TeknikServisOtomasyonu.sln` dosyasını açarak projeyi derleyin.
 4.  **Çalıştırın:**
     `F5` tuşuna basarak uygulamayı başlatabilirsiniz.
 
